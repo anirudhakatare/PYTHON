@@ -12,4 +12,6 @@ class Employee:
     
 e1 = Employee(34000,"ani",4)
 
+e  = print(e1.get_salary())
+
 e1.get_info()
